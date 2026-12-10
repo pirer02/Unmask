@@ -17,3 +17,10 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
+
+# Claves de Firebase (nunca subir)
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore
+.env

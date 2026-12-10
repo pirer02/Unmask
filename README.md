@@ -25,8 +25,11 @@
 ## 🚀 Instalación y Descarga
 Descarga la última versión jugable desde la sección de **Releases** y únete a la partida.
 
-* [Descargar Unmask (https://github.com/pirer02/Unmask/releases/download/1.0.0/Unmask.apk)]
+* [Descargar Unmask (.apk)](https://github.com/pirer02/Unmask/releases/download/1.0.0/Unmask.apk)
 
 Para clonar y revisar el código fuente localmente:
 ```bash
-git clone [https://github.com/pirer02/Unmask.git](https://github.com/pirer02/Unmask.git)
+git clone https://github.com/pirer02/Unmask.git
+```
+
+> **Nota:** La aplicación usa Firebase. Por seguridad, los archivos `composeApp/google-services.json` y `iosApp/iosApp/GoogleService-Info.plist` no están en el repositorio: para compilarla necesitas tu propio proyecto de Firebase y colocar ahí esos archivos.
